@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Assignment1.MessageDispatcher/Assignment1.MessageDispatcher.csproj" />
+  <Project Path="Assignment2.WebhookProcessor/Assignment2.WebhookProcessor.csproj" />
+</Solution>
